@@ -70,7 +70,7 @@ export default function LandingPage() {
           href: "#features",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/medium-shot-colleagues-talking_23-2149006917.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/medium-shot-colleagues-talking_23-2149006917.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -211,7 +211,7 @@ export default function LandingPage() {
           quote: "Fantastic service and quick turnaround.",
           tag: "Happy",
           avatarSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-correcting-grammar-mistakes_23-2150171372.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-colleagues-talking_23-2149006917.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-colleagues-talking_23-2149006917.jpg?_wi=2",
           imageAlt: "business portrait professional",
         },
         {
@@ -244,7 +244,7 @@ export default function LandingPage() {
           quote: "Very professional and easy to work with.",
           tag: "Expert",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-attractive-woman-white-shirt-dreamily-looking-camera-with-desk-background-modern-office_574295-5167.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/white-sculptural-chair-futuristic-curved-interior_1194-640230.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/white-sculptural-chair-futuristic-curved-interior_1194-640230.jpg?_wi=1",
           imageAlt: "business portrait professional",
         },
         {
@@ -323,7 +323,7 @@ export default function LandingPage() {
           required: true,
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/white-sculptural-chair-futuristic-curved-interior_1194-640230.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/white-sculptural-chair-futuristic-curved-interior_1194-640230.jpg?_wi=2"
     />
   </div>
 
